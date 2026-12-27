@@ -130,6 +130,15 @@ class Restaurant(Base):
         default=True,
         nullable=False
     )
+    latitude: Mapped[float | None] = mapped_column(
+        Float,
+        nullable=True
+    )
+
+    longitude: Mapped[float | None] = mapped_column(
+        Float,
+        nullable=True
+    )
 
     # Relationships
 
